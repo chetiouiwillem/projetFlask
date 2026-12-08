@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    return 'Hello from Flask !'
+    return 'Hello from Flask, version modifiée !'
 
 
 @app.route('/plus_one')
