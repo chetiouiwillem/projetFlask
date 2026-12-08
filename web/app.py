@@ -4,6 +4,11 @@ import json
 app = Flask(__name__)
 
 
+@app.route('/')
+def hello():
+    return 'Hello from Flask !'
+
+
 @app.route('/plus_one')
 def plus_one():
     x = int(request.args.get('x', 1))
